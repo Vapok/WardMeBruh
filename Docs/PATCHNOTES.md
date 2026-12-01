@@ -1,3 +1,8 @@
+# 1.0.6 - Valheim 1.0.32 Update & Dependency Alignment
+* **Dependency & Engine Alignment**:
+  * Updated internalized dependency `Vapok.Valheim.Common` to 3.1032.1.
+  * Updated `JotunnLib` to 2.30.3 and aligned game assembly references to Valheim 1.0.32.
+
 # 1.0.5 - Valheim 1.0.30 Update & Session Reload Fix
 * **Runic Keystone One-Time Registration Guard (`Items/KeystoneItemFactory.cs`)**:
   * Unsubscribed `PrefabManager.OnVanillaPrefabsAvailable -= RegisterKeystoneItems` after initial registration and added idempotency guards (`_customKeystones.ContainsKey(rune)` and `PrefabManager.Instance.GetPrefab(prefabName) != null`) in `RegisterKeystone`.

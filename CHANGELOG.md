@@ -1,3 +1,6 @@
+# 1.0.6 - Valheim 1.0.32 Update & Dependency Alignment
+* **Compatibility**: Updated Jotunn to 2.30.3 and dependencies for Valheim 1.0.32 stability.
+
 # 1.0.5 - Valheim 1.0.30 Update & Session Reload Fix
 * **Session Reload Fix**: Fixed duplicate Runic Keystone registration errors in the log when logging out to the main menu and starting a new session.
 * **Compatibility**: Updated dependencies for Valheim 1.0.30.

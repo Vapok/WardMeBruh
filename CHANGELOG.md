@@ -1,3 +1,6 @@
+# 1.0.7 - Store Packaging & Dependency Alignment
+* **Compatibility**: Updated internal dependencies and store build packaging.
+
 # 1.0.6 - Valheim 1.0.32 Update & Dependency Alignment
 * **Compatibility**: Updated Jotunn to 2.30.3 and dependencies for Valheim 1.0.32 stability.
 
